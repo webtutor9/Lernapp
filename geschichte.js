@@ -594,6 +594,388 @@ Alexander gründet **Alexandria** als neue Hauptstadt. Sein General **Ptolemaios
     { f: "Welche Reihenfolge der Reiche ist richtig?", o: ["Neues – Mittleres – Altes Reich", "Altes – Mittleres – Neues Reich", "Mittleres – Altes – Neues Reich", "Altes – Neues – Mittleres Reich"], r: 1, e: "Zuerst das Alte, dann das Mittlere, zuletzt das Neue Reich." },
     { f: "Waren die Ptolemäer Ägypter?", o: ["Ja, sie stammten aus Theben", "Nein, sie waren Griechen, liessen sich aber als Pharaonen darstellen", "Nein, sie waren Perser", "Nein, sie waren Römer"], r: 1, e: "Ptolemaios war ein General Alexanders des Grossen." }
   ]
+},
+{
+  id: "goetterwelt",
+  titel: "Ägypten: Die Götterwelt",
+  text: `Wie kamen die Ägypter auf ihre Götter? Sie **beobachteten die Natur** sehr genau: die Sonne, den Nil und die Tiere. Was sie nicht erklären konnten, sahen sie als **Wirken göttlicher Wesen**. Viele Götter haben darum den **Kopf eines Tieres**: Die Eigenschaften des Tieres wurden zu den Eigenschaften des Gottes.
+
+**Die zwei Hauptachsen:** die **Sonne** (zieht von Osten nach Westen) und der **Nil** (fliesst von Süden nach Norden). Beide bestimmten das ganze Leben.
+
+**Vom Tier zum Gott** (aus dem Film «Königreiche am Fluss – der Nil»)
+
+| Tier → Gott | Was die Ägypter beobachteten |
+|---|---|
+| Mantelpavian → Kinder des Sonnengottes | weckt die Menschen, «begrüsst» am Morgen die Sonne |
+| Wanderfalke → **Horus** | jagt gefrässige Tauben, hilft so den Bauern; sieht aus der Höhe alles |
+| Kobra → Beschützerin des Pharao | gefährlich, gefürchtet; ihr Gift brennt wie die Sonnenstrahlen |
+| Skarabäus → Reise der Sonne | rollt eine Kugel, kommt aus dem Boden |
+| Katzenfisch (Wels) → Helfer des Sonnengottes | lebt in der Dunkelheit, hilft der Sonne auf dem Weg nach Westen |
+| Flusspferd → **Taweret** (Toeris) | Mütter verteidigen ihre Jungen |
+| Krokodil → **Sobek** | mag die Hitze, frisst andere Tiere |
+| Ibis → **Thot** | kommt mit der Flut, frisst Parasiten, gilt als weise |
+| Heuschrecke → Fluch des Seth | frisst die Ernte, eine Plage |
+| Schakal (Aasfresser) → **Anubis** | streift bei den Gräbern umher |
+
+**Wichtige Götter**
+- **Re**: Schöpfer- und Sonnengott, König der Götter. Der Pharao galt als **Sohn des Re**.
+- **Osiris**: Zeichen der **Fruchtbarkeit**, Herrscher des **Jenseits** und Totenrichter. Er wird **mumifiziert** dargestellt (grün, mit Krone, Krummstab und Geissel).
+- **Seth**: Gott des **Chaos**. Er tötete seinen Bruder Osiris, verteilte ihn über ganz Ägypten und wurde in die **Wüste** verbannt.
+- **Horus**: Sohn des Osiris, Falkenkopf, «sieht alles». Oft mit der **Doppelkrone**.
+- **Anubis**: Schakalkopf, zuständig für die **Mumifizierung**, begleitet die Toten in die Unterwelt.
+- **Thot**: Ibiskopf, Gott der **Weisheit und der Schreiber**.
+- **Maat**: Göttin mit der **Straussenfeder** auf dem Kopf. Sie steht für **Wahrheit, Gerechtigkeit und Ordnung**.
+- **Isis**: ideale Ehefrau und Beschützerin der Kinder. **Nephthys**: Beschützerin des Sargs.
+
+**Zeichen, die man kennen muss**
+- **Anch-Kreuz** (Henkelkreuz): ewiges Leben
+- **Was-Zepter**: Macht
+- **Weisse Krone** = Süden (Oberägypten), **Rote Krone** = Norden (Unterägypten), **Doppelkrone** = vereinigtes Reich
+
+**Achtung:** Oberägypten liegt im **Süden**, Unterägypten im **Norden**, weil der Nil von Süden nach Norden fliesst («oben» = flussaufwärts).`,
+  karten: [
+    ["Wie entstanden viele ägyptische Götter?", "Aus der Beobachtung der Natur: Eigenschaften von Tieren (und Sonne, Nil) wurden Eigenschaften von Göttern."],
+    ["Die zwei Hauptachsen Ägyptens", "Die Sonne (Osten → Westen) und der Nil (Süden → Norden)"],
+    ["Horus", "Falkenkopf; Sohn des Osiris; «sieht alles»; oft mit Doppelkrone. Tier: Wanderfalke"],
+    ["Anubis", "Schakalkopf; zuständig für die Mumifizierung; begleitet die Toten ins Jenseits"],
+    ["Thot", "Ibiskopf; Gott der Weisheit und der Schreiber; notiert beim Totengericht das Ergebnis"],
+    ["Sobek", "Krokodilgott"],
+    ["Taweret (Toeris)", "Nilpferdgöttin; Mütter verteidigen ihre Jungen"],
+    ["Osiris", "Fruchtbarkeit; Herrscher des Jenseits; mumifiziert dargestellt"],
+    ["Seth", "Gott des Chaos; tötete Osiris; wurde in die Wüste verbannt"],
+    ["Re", "Schöpfer- und Sonnengott, König der Götter; der Pharao gilt als sein Sohn"],
+    ["Maat", "Göttin mit Straussenfeder: Wahrheit, Gerechtigkeit, Ordnung"],
+    ["Skarabäus", "Käfer, der eine Kugel rollt: Sinnbild für die Reise der Sonne"],
+    ["Kobra", "gefürchtet; Beschützerin des Pharao; Gift wie brennende Sonnenstrahlen"],
+    ["Anch-Kreuz", "Zeichen für ewiges Leben"],
+    ["Was-Zepter", "Zeichen der Macht"],
+    ["Weisse Krone / Rote Krone / Doppelkrone", "Süden (Oberägypten) / Norden (Unterägypten) / vereinigtes Reich"],
+    ["Liegt Oberägypten im Norden oder Süden?", "Im Süden (flussaufwärts, der Nil fliesst nach Norden)"]
+  ],
+  aufgaben: [
+    { f: "Erkläre an zwei Beispielen, wie die Ägypter aus Tieren Götter gemacht haben.", l: "Zum Beispiel:\n\n- Der **Schakal** streift bei den Gräbern umher → **Anubis** mit Schakalkopf wird Gott der Toten und der Mumifizierung.\n- Der **Ibis** kommt mit der Flut und gilt als weise → **Thot** mit Ibiskopf wird Gott der Weisheit und der Schreiber.\n\n**Grundidee:** Eine beobachtete Eigenschaft des Tieres wird zur Aufgabe des Gottes." },
+    { f: "Warum haben so viele ägyptische Götter einen Tierkopf?", l: "Die Ägypter sahen in der Natur das Wirken von Göttern. Sie übertrugen Eigenschaften von Tieren (stark, schützend, gefährlich, weise) auf Götter. Mit der Zeit vermischten sich Tier- und Menschengestalt: Körper eines Menschen, Kopf eines Tieres." },
+    { f: "Erzähle kurz die Geschichte von Osiris und Seth.", l: "Seth, der Gott des Chaos, tötete seinen Bruder Osiris und verteilte ihn über ganz Ägypten. Seth wurde in die Wüste verbannt. Osiris wurde Herrscher des Jenseits; darum wird er mumifiziert dargestellt. Sein Sohn ist Horus." },
+    { f: "Welche Kronen gab es und was bedeuten sie?", l: "Weisse Krone = Süden (Oberägypten), rote Krone = Norden (Unterägypten), Doppelkrone = beide vereint, also das ganze Reich." },
+    { f: "Woran erkennst du auf einem Bild Horus, Anubis und Thot?", l: "Horus: Falkenkopf. Anubis: Schakalkopf (schwarz). Thot: Ibiskopf (langer gebogener Schnabel)." }
+  ],
+  quiz: [
+    { f: "Welchen Kopf hat Anubis?", o: ["Falke", "Schakal", "Ibis", "Krokodil"], r: 1, e: "Anubis hat den Kopf eines Schakals." },
+    { f: "Welchen Kopf hat Thot?", o: ["Ibis", "Falke", "Nilpferd", "Kobra"], r: 0, e: "Thot hat einen Ibiskopf und ist Gott der Weisheit und der Schreiber." },
+    { f: "Welcher Gott hat einen Falkenkopf?", o: ["Seth", "Osiris", "Horus", "Sobek"], r: 2, e: "Horus: Wie ein Falke sieht er aus der Höhe alles." },
+    { f: "Welches Tier steht hinter dem Gott Sobek?", o: ["Krokodil", "Pavian", "Skarabäus", "Schakal"], r: 0, e: "Sobek ist der Krokodilgott." },
+    { f: "Wofür steht Seth?", o: ["Fruchtbarkeit", "Weisheit", "Chaos", "Ordnung"], r: 2, e: "Seth ist der Gott des Chaos; er tötete Osiris." },
+    { f: "Wie wird Osiris dargestellt?", o: ["als Falke", "mumifiziert", "als Krokodil", "als Kind"], r: 1, e: "Osiris ist Herrscher des Jenseits und wird mumifiziert dargestellt." },
+    { f: "Was bedeutet das Anch-Kreuz?", o: ["Macht", "ewiges Leben", "Krieg", "Wasser"], r: 1, e: "Das Anch-Kreuz (Henkelkreuz) steht für ewiges Leben." },
+    { f: "Wofür ist der Skarabäus ein Sinnbild?", o: ["für den Nil", "für die Reise der Sonne", "für den Tod des Osiris", "für das Militär"], r: 1, e: "Er rollt eine Kugel wie die Sonne über den Himmel." },
+    { f: "Welche Krone steht für Unterägypten (den Norden)?", o: ["die weisse Krone", "die rote Krone", "die Doppelkrone", "die Federkrone"], r: 1, e: "Rote Krone = Norden (Unterägypten), weisse Krone = Süden (Oberägypten)." },
+    { f: "Wo liegt Oberägypten?", o: ["im Norden", "im Süden", "im Osten", "im Westen"], r: 1, e: "Der Nil fliesst nach Norden. «Oben» heisst flussaufwärts, also im Süden." },
+    { f: "Welche Göttin steht für Wahrheit, Gerechtigkeit und Ordnung?", o: ["Isis", "Nephthys", "Maat", "Taweret"], r: 2, e: "Ihr Zeichen ist die Straussenfeder." },
+    { f: "Wie entstanden viele ägyptische Götter?", o: ["Der Pharao erfand sie per Befehl", "Aus der Beobachtung der Natur und der Tiere", "Die Griechen brachten sie mit", "Aus Büchern der Römer"], r: 1, e: "Eigenschaften von Tieren, Sonne und Nil wurden zu Eigenschaften der Götter." }
+  ]
+},
+{
+  id: "religion-totenkult",
+  titel: "Ägypten: Religion, Totenkult und Mumien",
+  text: `**Religion** heisst: Glauben an das Wirken einer **überirdischen Gewalt**. Meist vertreten **Priester** die Menschen vor der Gottheit und führen die kultischen Handlungen aus.
+
+**Religiöse Vorstellungen**
+- Die Ägypter sahen in vielen **Naturerscheinungen** das Wirken göttlicher Wesen.
+- Mit der Zeit veränderten sich die Vorstellungen: Götter bekamen **menschliche Gestalt**, oder **Tier- und Menschengestalt vermischten sich**.
+- Jeder Gott hatte seinen eigenen **Tempel**. Dort führten **Priester** stellvertretend für alle Ägypter **täglich Opferhandlungen** durch, um die Götter **gnädig zu stimmen**.
+- Bei **religiösen Festen** öffneten sich die Tempel, und das Volk konnte bei **Prozessionen** den Götterbildern zujubeln.
+- **Maat** (Straussenfeder) stand für **Wahrheit, Gerechtigkeit und Ordnung**. **Re**, der Schöpfer- und Sonnengott, war König der Götter und Herr der Maat.
+- Der **Pharao** galt als **Sohn des Re**. Seine Aufgabe: dafür sorgen, dass die Maat beachtet wird, **alles Schlechte verhindern** und die Ordnung in der Welt verteidigen.
+
+**Totenkult und Mumifizierung**
+- Die Ägypter glaubten, dass der Verstorbene im **Jenseits** ein Leben weiterführt, das dem Leben auf der Erde gleicht. Darum gab man ihm **Grabbeilagen** mit.
+- Wichtig war, dass der **Körper erhalten** blieb: Die **Seele** verlässt beim Tod den Körper und soll zu ihm **zurückkehren** können.
+- Früher begrub man die Toten in **einfachen Gruben im trockenen, salzhaltigen Wüstensand**. Die Leichen trockneten aus und blieben so erhalten: **natürliche Mumifizierung**. Für die Armen blieb es dabei.
+- Ab etwa **2500 v. Chr.** bestatteten die Reichen ihre Toten in **Holzsärgen**. Ohne Kontakt zum Wüstensand zog der Körper Feuchtigkeit an und **verweste schneller**. Darum begann man, die Leichen **künstlich zu mumifizieren**. Die Technik wurde so gut, dass Mumien heute noch hervorragend erhalten sind.
+- Vornehmen Toten gab man **Papyrusrollen** mit der **Rechtfertigungsrede** für das **Totengericht** mit ins Grab.
+
+**Kette zum Merken:** Wüstensand → natürliche Mumie → Holzsarg → Leiche verwest → künstliche Mumifizierung.
+
+**Beispiel:** Die goldene **Totenmaske des Pharaos Tutanchamun** (14. Jh. v. Chr.).
+
+**Vergleich mit dem Christentum** (Aufgabe im Buch)
+- **Ähnlich:** Glaube an ein Leben nach dem Tod; ein Gericht nach dem Tod, bei dem das Leben beurteilt wird; Gebote wie «nicht töten»; Priester; Feste und Prozessionen.
+- **Anders:** viele Götter statt eines Gottes; Götter mit Tierköpfen; der König gilt als Sohn eines Gottes; Mumifizierung und Grabbeilagen, weil der Körper erhalten bleiben muss.`,
+  karten: [
+    ["Religion (Definition)", "Glauben an das Wirken einer überirdischen Gewalt; meist vertreten Priester die Menschen vor der Gottheit"],
+    ["Aufgabe der Priester", "täglich Opferhandlungen vor den Götterbildern, stellvertretend für alle, um die Götter gnädig zu stimmen"],
+    ["Wann konnte das Volk die Götterbilder sehen?", "Bei religiösen Festen und Prozessionen, wenn sich die Tempel öffneten"],
+    ["Aufgabe des Pharao in der Religion", "Als Sohn des Re dafür sorgen, dass die Maat beachtet wird, und alles Schlechte verhindern"],
+    ["Warum musste der Körper erhalten bleiben?", "Damit die Seele, die beim Tod den Körper verlässt, zurückkehren konnte"],
+    ["Grabbeilagen", "Gegenstände für das Weiterleben im Jenseits, das dem Leben auf der Erde glich"],
+    ["Natürliche Mumifizierung", "Leiche trocknet im trockenen, salzhaltigen Wüstensand aus und bleibt erhalten"],
+    ["Warum begann man künstlich zu mumifizieren?", "Ab etwa 2500 v. Chr. Holzsärge: kein Kontakt zum Sand, Körper zieht Feuchtigkeit an und verwest"],
+    ["Rechtfertigungsrede", "Text auf Papyrus, den der Tote vor dem Totengericht aufsagen sollte; wurde ins Grab mitgegeben"],
+    ["Tutanchamun", "Pharao (14. Jh. v. Chr.); berühmt durch seine goldene Totenmaske"]
+  ],
+  aufgaben: [
+    { f: "Erkläre, warum die Ägypter ihre Toten mumifizierten.", l: "Sie glaubten an ein Weiterleben im Jenseits. Die Seele verlässt beim Tod den Körper und soll zurückkehren können. Dafür musste der **Körper erhalten** bleiben." },
+    { f: "Wie kam es von der natürlichen zur künstlichen Mumifizierung?", l: "Früher: Gruben im trockenen, salzhaltigen Wüstensand → Leichen trockneten aus (natürliche Mumien). Ab etwa 2500 v. Chr. benutzten Reiche **Holzsärge** → kein Kontakt zum Sand, der Körper zog Feuchtigkeit an und verweste. Darum entwickelten sie die künstliche Mumifizierung." },
+    { f: "Welche Aufgaben hatten Priester und Pharao in der ägyptischen Religion?", l: "**Priester:** täglich Opferhandlungen in den Tempeln, stellvertretend für alle Ägypter, um die Götter gnädig zu stimmen.\n\n**Pharao:** als Sohn des Re dafür sorgen, dass die Maat (Wahrheit, Gerechtigkeit, Ordnung) beachtet wird, und alles Schlechte verhindern." },
+    { f: "Nenne zwei Gemeinsamkeiten und zwei Unterschiede zwischen der ägyptischen Religion und dem Christentum.", l: "**Gemeinsam:** Leben nach dem Tod; Gericht nach dem Tod; Gebote wie «nicht töten»; Priester, Feste.\n\n**Unterschiede:** viele Götter statt einem; Götter mit Tierköpfen; König als Sohn eines Gottes; Mumifizierung und Grabbeilagen." },
+    { f: "Warum gab man Toten Grabbeilagen mit?", l: "Weil man glaubte, dass sie im Jenseits ein Leben führen, das dem auf der Erde gleicht. Dort brauchen sie Essen, Gegenstände, Schmuck usw." }
+  ],
+  quiz: [
+    { f: "Warum musste der Körper der Toten erhalten bleiben?", o: ["damit man ihn ausstellen konnte", "damit die Seele zurückkehren konnte", "damit er nicht stinkt", "weil der Pharao es befahl"], r: 1, e: "Die Seele verlässt beim Tod den Körper und soll zurückkehren können." },
+    { f: "Wie entstanden die ersten (natürlichen) Mumien?", o: ["in Holzsärgen", "im trockenen, salzhaltigen Wüstensand", "im Nilwasser", "in Pyramiden"], r: 1, e: "Der Sand trocknete die Leichen aus." },
+    { f: "Warum begann man ab etwa 2500 v. Chr. künstlich zu mumifizieren?", o: ["Weil es keinen Sand mehr gab", "Weil die Leichen in Holzsärgen schneller verwesten", "Weil die Griechen es verlangten", "Weil die Pyramiden zu kalt waren"], r: 1, e: "Ohne Kontakt zum Sand zog der Körper Feuchtigkeit an." },
+    { f: "Wer führte in den Tempeln täglich die Opferhandlungen durch?", o: ["die Bauern", "die Priester", "die Schreiber", "die Soldaten"], r: 1, e: "Stellvertretend für alle Ägypter, um die Götter gnädig zu stimmen." },
+    { f: "Was gab man vornehmen Toten auf Papyrus mit ins Grab?", o: ["ein Kochrezept", "die Rechtfertigungsrede für das Totengericht", "eine Landkarte", "einen Steuerbescheid"], r: 1, e: "Diese Rede sollten sie vor dem Totengericht aufsagen." },
+    { f: "Wessen Sohn war der Pharao nach ägyptischem Glauben?", o: ["Sohn des Re", "Sohn des Seth", "Sohn der Maat", "Sohn des Anubis"], r: 0, e: "Darum musste er die Ordnung der Maat verteidigen." },
+    { f: "Wann konnte das Volk die Götterbilder sehen?", o: ["jeden Tag im Tempel", "bei Festen und Prozessionen", "nie", "nur im Grab"], r: 1, e: "Sonst durften nur die Priester in die Tempel." }
+  ]
+},
+{
+  id: "totengericht",
+  titel: "Ägypten: Das Totengericht",
+  text: `Wie stellten sich die Ägypter das Totengericht vor? Das zeigt ein **Papyrus aus dem Grab des Schreibers Hunefer** (um **1300 v. Chr.**) aus dem **Totenbuch**. Das Bild hat **drei Szenen**.
+
+**Szene 1: Vor den 14 Richtern**
+Hunefer **kniet vor 14 sitzenden Göttern** und sagt Texte auf. Er **beteuert, keine Sünden** begangen zu haben: «Ich habe kein Unrecht gegen Menschen begangen. Ich habe keinen Gott beleidigt. Ich habe keine Tiere misshandelt. Ich habe nicht getötet. Ich bin rein, ich bin rein, ich bin rein.»
+
+**Szene 2: Das Wiegen des Herzens**
+- **Anubis** (Schakalkopf) führt Hunefer zur **Waage**.
+- Auf der einen Waagschale liegt das **Herz** (steht für Hunefers Charakter und Lebensführung), auf der anderen die **Feder der Maat** (Wahrheit, Gerechtigkeit, Ordnung).
+- Beide müssen im **Gleichgewicht** sein.
+- **Thot** (Ibiskopf) **schreibt das Ergebnis auf**.
+- **Ammit**, die «Totenfresserin» mit dem **Krokodilkopf**, wartet: Besteht der Tote die Prüfung **nicht**, **frisst** sie ihn. Dann stirbt er ein **zweites Mal** und hat kein Weiterleben im Jenseits.
+
+**Szene 3: Vor Osiris**
+- **Horus** (Falkenkopf), der Sohn des Osiris, führt den Toten zur **Urteilsverkündung** vor den Thron des **Osiris**.
+- **Osiris** ist der Herrscher des Jenseits. Er trägt eine Krone, den **Götterbart**, **Krummstab und Geissel** (Peitsche) als Herrschaftszeichen.
+- Hinter ihm stehen **Isis** (ideale Ehefrau, Beschützerin der Kinder) und **Nephthys** (Beschützerin des Sargs).
+- Über der Szene schwebt das **Horus-Auge**; vor Osiris stehen auf einer Lotusblüte die **vier Söhne des Horus**.
+
+| Figur (Zeichen) | Aufgabe |
+|---|---|
+| Anubis (Schakalkopf) | führt den Toten zur Waage |
+| Thot (Ibiskopf) | schreibt das Ergebnis auf |
+| Ammit (Krokodilkopf) | frisst den, der nicht besteht |
+| Maat (Feder) | Gegengewicht zum Herzen |
+| Horus (Falkenkopf) | führt den Toten zu Osiris |
+| Osiris (Krummstab, Geissel) | verkündet das Urteil |
+
+**Warum haben sich die Ägypter das Totengericht ausgedacht?** (eigene Überlegungen sind erwünscht)
+- Damit die Menschen sich **an die Regeln halten** und keinen Unfug machen. Das war auch **gut für den Pharao** und die Ordnung im Staat.
+- Um das **Trauern einfacher** zu machen: Wer gut gelebt hat, lebt weiter.
+- Es erklärt, was nach dem Tod passiert, und gibt **Hoffnung**.
+
+**Zu Mumien im Museum** (Aufgabe im Buch): **Dafür:** man lernt viel über Geschichte und Medizin, Mumien bleiben geschützt erhalten. **Dagegen:** Mumien sind tote Menschen mit Würde; sie wollten nach ihrem Glauben im Grab bleiben, damit die Seele zurückkehren kann.`,
+  karten: [
+    ["Woher stammt das bekannte Bild des Totengerichts?", "Papyrus aus dem Grab des Schreibers Hunefer, um 1300 v. Chr. (Totenbuch)"],
+    ["Szene 1 des Totengerichts", "Der Tote kniet vor 14 Göttern und beteuert, keine Sünden begangen zu haben"],
+    ["Szene 2 des Totengerichts", "Anubis führt ihn zur Waage: Herz gegen Feder der Maat; Thot schreibt; Ammit wartet"],
+    ["Szene 3 des Totengerichts", "Horus führt ihn zur Urteilsverkündung vor Osiris; dahinter Isis und Nephthys"],
+    ["Was wird gegen das Herz gewogen?", "Die Feder der Maat (Wahrheit, Gerechtigkeit, Ordnung)"],
+    ["Wofür steht das Herz auf der Waage?", "Für den Charakter und die Lebensführung des Toten"],
+    ["Ammit", "«Totenfresserin» mit Krokodilkopf; frisst den, der die Prüfung nicht besteht (zweiter Tod)"],
+    ["Rolle des Thot beim Totengericht", "Er schreibt das Ergebnis der Prüfung auf"],
+    ["Herrschaftszeichen des Osiris", "Krone, Götterbart, Krummstab und Geissel"],
+    ["Isis und Nephthys", "Isis: ideale Ehefrau, Beschützerin der Kinder. Nephthys: Beschützerin des Sargs"],
+    ["Wie viele Richter sitzen beim Totengericht?", "14 Götter"],
+    ["Was passiert, wenn der Tote die Prüfung nicht besteht?", "Ammit frisst ihn; er stirbt ein zweites Mal, kein Weiterleben im Jenseits"]
+  ],
+  aufgaben: [
+    { f: "Beschreibe die drei Szenen des Totengerichts in der richtigen Reihenfolge.", l: "1. Der Tote kniet vor **14 Göttern** und beteuert, keine Sünden begangen zu haben.\n2. **Anubis** führt ihn zur **Waage**: Sein **Herz** wird gegen die **Feder der Maat** gewogen. **Thot** schreibt das Ergebnis auf, **Ammit** frisst ihn, falls er nicht besteht.\n3. **Horus** führt ihn zur **Urteilsverkündung** vor **Osiris**, hinter dem **Isis** und **Nephthys** stehen." },
+    { f: "Was bedeutet es, wenn Herz und Feder im Gleichgewicht sind?", l: "Der Tote hat nach der Maat gelebt, also wahrhaftig, gerecht und ordentlich. Er besteht die Prüfung und darf im Jenseits weiterleben." },
+    { f: "Warum haben sich die Ägypter das Totengericht ausgedacht? Formuliere auch eigene Überlegungen.", l: "Mögliche Antworten:\n\n- Damit die Menschen sich an die Regeln halten (gut für den Pharao und die Ordnung).\n- Um das Trauern leichter zu machen.\n- Um zu erklären, was nach dem Tod geschieht, und Hoffnung zu geben.\n\nEigene Überlegungen zählen, wenn sie begründet sind." },
+    { f: "Ordne zu: Schakalkopf, Ibiskopf, Krokodilkopf, Falkenkopf.", l: "Schakalkopf → Anubis; Ibiskopf → Thot; Krokodilkopf → Ammit; Falkenkopf → Horus." },
+    { f: "Nenne je ein Argument für und gegen das Ausstellen von Mumien im Museum.", l: "**Dafür:** Man lernt viel über das Leben und den Glauben der Ägypter; Mumien bleiben geschützt.\n\n**Dagegen:** Es sind Tote mit Würde; nach ihrem Glauben sollten sie im Grab bleiben, damit die Seele zurückkehren kann." }
+  ],
+  quiz: [
+    { f: "Was liegt beim Totengericht auf der anderen Waagschale als das Herz?", o: ["ein Stein", "die Feder der Maat", "Gold", "ein Skarabäus"], r: 1, e: "Die Feder steht für Wahrheit, Gerechtigkeit und Ordnung." },
+    { f: "Wer führt den Toten zur Waage?", o: ["Horus", "Anubis", "Thot", "Osiris"], r: 1, e: "Anubis mit dem Schakalkopf." },
+    { f: "Wer schreibt das Ergebnis der Prüfung auf?", o: ["Thot", "Isis", "Ammit", "Seth"], r: 0, e: "Thot mit dem Ibiskopf ist der Gott der Schreiber." },
+    { f: "Was macht Ammit, wenn der Tote die Prüfung nicht besteht?", o: ["Sie lässt ihn frei", "Sie frisst ihn", "Sie bringt ihn zu Osiris", "Sie schreibt alles auf"], r: 1, e: "Dann stirbt er ein zweites Mal, ohne Weiterleben im Jenseits." },
+    { f: "Vor wie vielen Göttern kniet der Tote in Szene 1?", o: ["3", "9", "14", "42"], r: 2, e: "Im Hunefer-Papyrus sind es 14 sitzende Götter." },
+    { f: "Wer führt den Toten in Szene 3 zu Osiris?", o: ["Anubis", "Horus", "Thot", "Nephthys"], r: 1, e: "Horus mit dem Falkenkopf, der Sohn des Osiris." },
+    { f: "Welche Herrschaftszeichen trägt Osiris?", o: ["Schwert und Schild", "Krummstab und Geissel", "Anch und Feder", "Pfeil und Bogen"], r: 1, e: "Dazu Krone und Götterbart." },
+    { f: "Welchen Kopf hat Ammit?", o: ["Schakal", "Ibis", "Krokodil", "Falke"], r: 2, e: "Ammit, die «Totenfresserin», hat einen Krokodilkopf." },
+    { f: "Aus wessen Grab stammt der Papyrus mit dem Totengericht?", o: ["aus dem Grab des Tutanchamun", "aus dem Grab des Schreibers Hunefer", "aus der Cheops-Pyramide", "aus dem Grab der Kleopatra"], r: 1, e: "Um 1300 v. Chr." },
+    { f: "Wofür steht das Herz auf der Waage?", o: ["für die Gesundheit", "für den Charakter und die Lebensführung", "für den Reichtum", "für die Familie"], r: 1, e: "Es zeigt, wie der Tote gelebt hat." }
+  ]
+},
+{
+  id: "schrift",
+  titel: "Ägypten: Hieroglyphen und Keilschrift",
+  text: `**Warum brauchte ein grosses Reich die Schrift?** Auf mündliche Anweisungen konnte man sich nicht verlassen, wenn
+- **Abgaben** (Steuern) festgelegt werden mussten,
+- **Vorräte** angelegt und rechtzeitig und gerecht verteilt werden sollten,
+- **Boten** mit Anweisungen in alle Landesteile geschickt wurden.
+
+Ausserdem bewahrte die Schrift **Wissen vor dem Vergessen**: Die **Taten der Pharaonen** wurden an spätere Generationen weitergegeben, **Gebete** begleiteten die Toten in die Ewigkeit, und mit dem **Kalender** konnte man die Zeit einteilen und den Termin der **Nilschwemme** voraussagen.
+
+**Die Hieroglyphen**
+- Die Ägypter erfanden die Schrift vor rund **5000 Jahren**. Wie genau sie entstand, weiss bis heute niemand.
+- Die Zeichen waren vor allem an **Tempeln und Gräbern in Stein gemeisselt**. Darum nannten die **Griechen** sie **Hieroglyphen** = «**heilige Eingrabungen**» (Einritzungen).
+- Hieroglyphen sind **Bild-, Deut- und Lautzeichen**. Zuerst bedeutete ein Bild einfach den Gegenstand, z.B. **Wellen für Wasser**. Als Lautzeichen schrieb man meist **nur Konsonanten**, die **Vokale musste man sich denken**.
+- Insgesamt **mehrere tausend** Zeichen, eine sehr komplizierte Schrift. Benutzt wurde sie über **drei Jahrtausende**.
+- Später nur noch für **offizielle Inschriften**: Lob des Pharao, Denkmäler, heilige Texte für Tempel und Gräber.
+- Im **Alltag** schrieb man mit **Pinsel und Tinte auf Papyrus** eine **vereinfachte Schrift**. Papyrus wurde aus der **Papyruspflanze** im Niltal gemacht: das «**Papier der Antike**». Daneben schrieb man auf Tonscherben und Stein-, Wachs- und Holztafeln.
+- Das **Schreibgerät** eines Schreibers (Holzbrett mit Farbnäpfen, Wasserbeutel, Pinselbehälter) wurde selbst zur Hieroglyphe für «**schreiben, malen, Schreiber**».
+- **Entzifferung:** Lange konnte niemand die Hieroglyphen lesen. **1799** fand man im Nildelta den **Stein von Rosette**: Darauf steht (196 v. Chr.) **derselbe Text in Hieroglyphen und auf Griechisch**. So konnte der Franzose **Jean-François Champollion** die Hieroglyphen **1822 entziffern**.
+
+**Die Keilschrift in Mesopotamien**
+- Etwa **zur gleichen Zeit** wie in Ägypten entstand auch in **Mesopotamien** eine Hochkultur. Mesopotamien heisst «**Land zwischen den Strömen**» oder «**Zweistromland**»: das fruchtbare Land an **Euphrat und Tigris** (heute **Irak, Iran, Syrien**).
+- Anders als der **Flächenstaat Ägypten** gab es dort zuerst **kein grosses Reich**, sondern **Stadtstaaten** der **Sumerer** (ab etwa 3000 v. Chr.), z.B. **Uruk**.
+- Um ihre Städte zu verwalten, erfanden die Sumerer um **2900 v. Chr.** die **Keilschrift**: etwa **600 Zeichen**, mit einem Griffel in **Tontafeln** gedrückt.
+- Sie wurde die **internationale Schrift des Alten Orients** und über **3000 Jahre** benutzt, sogar am ägyptischen Königshof.
+
+| | Hieroglyphen | Keilschrift |
+|---|---|---|
+| Wo? | Ägypten | Mesopotamien |
+| Wann? | vor 5000 Jahren | um 2900 v. Chr. |
+| Zeichen | tausende | etwa 600 |
+| Worauf? | Stein, Papyrus | Tontafeln |
+| Wer? | Ägypter | Sumerer |
+
+**Vor- und Nachteile** (Aufgabe im Buch): Hieroglyphen sind **schön** und als Bilder anschaulich, aber **schwer zu lernen** (tausende Zeichen) und langsam zu schreiben. Die Keilschrift hat **weniger Zeichen**, ist schneller zu schreiben und wurde **international** verstanden; Tontafeln sind aber schwer und zerbrechlich.
+
+**Was wäre ohne Schrift nicht möglich gewesen?** Verwaltung und Steuern, gerechte Verteilung der Vorräte, Vermessen der Felder, Kalender und Nilschwemme, Pyramidenbau (Planen, Rechnen, Arbeiter einteilen), religiöse Texte wie das Totenbuch.`,
+  karten: [
+    ["Hieroglyphen (Wortbedeutung)", "griechisch: «heilige Eingrabungen» (Einritzungen)"],
+    ["Wozu brauchte das Reich die Schrift? (3 Beispiele)", "Abgaben festlegen, Vorräte gerecht verteilen, Boten mit Anweisungen schicken"],
+    ["Drei Arten von Hieroglyphen", "Bild-, Deut- und Lautzeichen"],
+    ["Besonderheit der Lautzeichen", "Meist nur Konsonanten; Vokale musste man sich denken"],
+    ["Papyrus", "Schreibmaterial aus der Papyruspflanze im Niltal, «Papier der Antike»"],
+    ["Stein von Rosette", "1799 im Nildelta gefunden; gleicher Text in Hieroglyphen und Griechisch (196 v. Chr.)"],
+    ["Champollion", "Franzose, der 1822 die Hieroglyphen entzifferte"],
+    ["Mesopotamien", "«Land zwischen den Strömen», Zweistromland an Euphrat und Tigris (heute Irak, Iran, Syrien)"],
+    ["Keilschrift", "Schrift der Sumerer, um 2900 v. Chr., etwa 600 Zeichen, auf Tontafeln"],
+    ["Wofür erfanden die Sumerer die Keilschrift?", "Um ihre Städte zu verwalten"],
+    ["Stadtstaaten vs. Flächenstaat", "Mesopotamien: viele Stadtstaaten (z.B. Uruk). Ägypten: ein grosser Flächenstaat"],
+    ["Alltagsschrift der Ägypter", "vereinfachte Schrift, mit Pinsel und Tinte auf Papyrus"]
+  ],
+  aufgaben: [
+    { f: "Was musste der Pharao alles aufschreiben lassen?", l: "Abgaben (Steuern), Vorräte und deren Verteilung, Anweisungen für Boten, seine Taten (für spätere Generationen), Gebete und religiöse Texte, den Kalender (Termin der Nilschwemme)." },
+    { f: "Erkläre, wie Champollion die Hieroglyphen entziffern konnte.", l: "Auf dem **Stein von Rosette** (gefunden 1799) stand derselbe Text in Hieroglyphen und auf Griechisch. Griechisch konnte man lesen. Durch den Vergleich konnte Champollion 1822 die Bedeutung vieler Hieroglyphen herausfinden." },
+    { f: "Vergleiche Hieroglyphen und Keilschrift in drei Punkten.", l: "Ort: Ägypten / Mesopotamien. Zeichen: mehrere tausend / etwa 600. Material: Stein und Papyrus / Tontafeln. Ausserdem: Die Keilschrift wurde die internationale Schrift des Alten Orients." },
+    { f: "Versetze dich in einen ägyptischen Schreiber: Nenne Vor- und Nachteile der Hieroglyphen im Vergleich zur Keilschrift.", l: "**Vorteile:** schön, anschaulich (Bilder), passend für Tempel und Gräber.\n\n**Nachteile:** tausende Zeichen, schwer zu lernen, langsam zu schreiben; nur in Ägypten verstanden. Die Keilschrift hatte nur etwa 600 Zeichen und war international." },
+    { f: "Welche Leistungen Ägyptens wären ohne Schrift nicht denkbar gewesen?", l: "Verwaltung und Steuern, Vorratswirtschaft, Vermessen der Felder nach der Nilschwemme, Kalender, Planung des Pyramidenbaus, Überlieferung der Taten der Pharaonen, religiöse Texte wie das Totenbuch." }
+  ],
+  quiz: [
+    { f: "Was bedeutet «Hieroglyphen»?", o: ["schnelle Schrift", "heilige Eingrabungen", "Bilder vom Nil", "Königsnamen"], r: 1, e: "So nannten die Griechen die in Stein gemeisselten Zeichen." },
+    { f: "Wer entzifferte die Hieroglyphen?", o: ["Herodot", "Champollion", "Alexander der Grosse", "Napoleon"], r: 1, e: "Der Franzose Jean-François Champollion, 1822." },
+    { f: "Was half bei der Entzifferung der Hieroglyphen?", o: ["die Cheops-Pyramide", "der Stein von Rosette", "das Grab des Tutanchamun", "eine Tontafel aus Uruk"], r: 1, e: "Darauf stand derselbe Text in Hieroglyphen und auf Griechisch." },
+    { f: "Was schrieben die Ägypter bei den Lautzeichen meistens nicht?", o: ["die Konsonanten", "die Vokale", "die Zahlen", "die Namen"], r: 1, e: "Vokale musste man sich denken." },
+    { f: "Woraus wurde Papyrus gemacht?", o: ["aus Ton", "aus der Papyruspflanze", "aus Tierhaut", "aus Holz"], r: 1, e: "Die Pflanze wuchs im Niltal." },
+    { f: "Wer erfand die Keilschrift?", o: ["die Ägypter", "die Sumerer", "die Griechen", "die Römer"], r: 1, e: "Die Sumerer in Mesopotamien, um 2900 v. Chr." },
+    { f: "Was bedeutet «Mesopotamien»?", o: ["Land der Pyramiden", "Land zwischen den Strömen", "Land der Sonne", "Land am Meer"], r: 1, e: "Gemeint ist das Zweistromland an Euphrat und Tigris." },
+    { f: "Wie viele Zeichen hatte die Keilschrift etwa?", o: ["26", "etwa 600", "mehrere tausend", "100'000"], r: 1, e: "Die Hieroglyphen hatten dagegen mehrere tausend Zeichen." },
+    { f: "Worauf schrieb man die Keilschrift?", o: ["auf Papyrus", "auf Tontafeln", "auf Seide", "auf Pergament"], r: 1, e: "Die Zeichen wurden mit einem Griffel in feuchten Ton gedrückt." },
+    { f: "Welche Flüsse gehören zu Mesopotamien?", o: ["Nil und Jordan", "Euphrat und Tigris", "Indus und Ganges", "Rhein und Donau"], r: 1, e: "Heute liegen dort Irak, Iran und Syrien." },
+    { f: "Wofür wurden Hieroglyphen später nur noch benutzt?", o: ["für Einkaufslisten", "für offizielle Inschriften", "für Briefe an Freunde", "gar nicht mehr"], r: 1, e: "Im Alltag schrieb man eine vereinfachte Schrift auf Papyrus." }
+  ]
+},
+{
+  id: "narmer",
+  titel: "Ägypten: Die Schminktafel des Narmer",
+  text: `Die **Schminktafel des Narmer** (um **3000 v. Chr.**) ist eines der ältesten Bilddokumente Ägyptens. Sie zeigt König **Narmer**, der als **Einiger von Ober- und Unterägypten** gilt. Das passt zur **Frühzeit**, in der das obere und das untere Land am Nil unter einem König geeint wurden.
+
+**Was man sieht** (Buchstaben wie auf dem Arbeitsblatt)
+- **A – Königsname**: oben in der Mitte, geschrieben mit einem **Fisch (Wels)** und einem **Meissel** = «Narmer».
+- **B – König des Nordens**: Narmer mit der **roten Krone** (Unterägypten). Hinter ihm ein **Diener, der seine Sandalen trägt**.
+- **C – Geköpfte Feinde**: Reihen von Feinden, deren Köpfe zwischen den Füssen liegen.
+- **D – Fabeltiere**: zwei Tiere mit langen, **verschlungenen Hälsen**.
+- **E – Stier**: zerstört eine **Stadtmauer** (der König als starker Stier).
+- **F – König mit Keule**: Narmer mit der **weissen Krone** (Oberägypten) erschlägt einen Feind.
+- **G – Falke und Papyrus**: Der Falke (**Horus**, Zeichen des Königs) hält einen Gefangenen; die **Papyruspflanzen** stehen für das **Nildelta** (Unterägypten).
+- **H – Fliehende Feinde**: ganz unten.
+
+**Deutung:** Narmer trägt auf der einen Seite die **weisse Krone** (Süden), auf der anderen die **rote Krone** (Norden). Die Tafel zeigt also: Er ist **Herrscher über beide Landesteile**, hat seine Feinde besiegt und das Land **vereint**. Später wurden die beiden Kronen zur **Doppelkrone** zusammengesetzt.
+
+**Wie die Ägypter Menschen darstellten** (Figuren nach Schema)
+- **Oberkörper** und **Schultern** von **vorn** (breite Schultern)
+- **Kopf** und **Beine** von der **Seite**
+- **Auge** von **vorn**, obwohl der Kopf seitlich ist
+
+**Proportionskanon:** Die Figuren wurden in ein **Raster aus Quadraten** eingefügt, damit sie immer gleich aussehen. Früher war ein Mensch **18 Quadrate** hoch; später wurde das Raster feiner (mehr Quadrate).
+
+Dazu kommt die **Bedeutungsperspektive**: Der König ist viel **grösser** als alle anderen.
+
+**So deutest du ein Bild an der Prüfung:**
+1. **Beschreiben:** Was sieht man? (Personen, Kronen, Tiere, Gegenstände)
+2. **Erklären:** Was bedeuten die Zeichen? (rote/weisse Krone, Falke = Horus, Grösse = Bedeutung)
+3. **Deuten:** Was will das Bild sagen? Wer hat es wohl machen lassen und warum?`,
+  karten: [
+    ["Schminktafel des Narmer", "um 3000 v. Chr.; zeigt König Narmer als Einiger von Ober- und Unterägypten"],
+    ["Wie ist Narmers Name geschrieben?", "Mit einem Fisch (Wels) und einem Meissel"],
+    ["Narmer mit roter Krone", "König des Nordens (Unterägypten); dahinter ein Diener mit seinen Sandalen"],
+    ["Narmer mit weisser Krone", "König des Südens (Oberägypten); erschlägt einen Feind mit der Keule"],
+    ["Falke und Papyrus auf der Narmer-Tafel", "Falke = Horus (der König); Papyrus = Nildelta (Unterägypten): Der König herrscht über den Norden"],
+    ["Stier auf der Narmer-Tafel", "Zerstört eine Stadtmauer: der König als starker Stier"],
+    ["Deutung der Narmer-Tafel", "Narmer herrscht über beide Landesteile, hat die Feinde besiegt und Ägypten vereint"],
+    ["Figuren nach Schema", "Oberkörper und Auge von vorn, Kopf und Beine von der Seite, breite Schultern"],
+    ["Proportionskanon", "Raster aus Quadraten, in das die Figuren eingefügt werden; früher 18 Quadrate hoch"],
+    ["Drei Schritte der Bilddeutung", "Beschreiben – Erklären – Deuten"]
+  ],
+  aufgaben: [
+    { f: "Beschreibe und deute die Schminktafel des Narmer.", l: "**Beschreiben:** Narmer erscheint einmal mit der weissen Krone, wie er einen Feind mit der Keule erschlägt, und einmal mit der roten Krone, gefolgt von einem Diener mit Sandalen. Dazu geköpfte und fliehende Feinde, ein Stier zerstört eine Stadtmauer, ein Falke über Papyrus, zwei Fabeltiere mit verschlungenen Hälsen.\n\n**Deuten:** Narmer ist Herrscher über Ober- **und** Unterägypten. Er hat seine Feinde besiegt und das Land vereint (Frühzeit, um 3000 v. Chr.)." },
+    { f: "Woran erkennt man, dass Narmer über ganz Ägypten herrscht?", l: "Er trägt auf einer Seite die weisse Krone (Oberägypten, Süden) und auf der anderen die rote Krone (Unterägypten, Norden). Ausserdem: Der Falke (Horus/König) beherrscht das Papyrusland (Nildelta)." },
+    { f: "Erkläre, wie die Ägypter Menschen gezeichnet haben.", l: "Nach einem festen Schema: Oberkörper und Auge von vorn, Kopf und Beine von der Seite, breite Schultern. Die Figuren wurden in ein Raster (Proportionskanon) eingefügt, früher 18 Quadrate hoch. Wichtige Personen grösser (Bedeutungsperspektive)." },
+    { f: "Warum ist der König auf der Tafel viel grösser als die anderen Figuren?", l: "Wegen der **Bedeutungsperspektive**: Je wichtiger eine Person, desto grösser wird sie dargestellt." },
+    { f: "Was war wohl der Zweck einer solchen Tafel? Formuliere eigene Überlegungen.", l: "Sie zeigt die Macht und den Sieg des Königs. Wer sie sah, sollte wissen: Narmer ist der starke Herrscher über das ganze Land. Eine Art Propaganda oder Siegesdenkmal. (Eigene, begründete Ideen sind erwünscht.)" }
+  ],
+  quiz: [
+    { f: "Wann entstand die Schminktafel des Narmer etwa?", o: ["um 3000 v. Chr.", "um 1300 v. Chr.", "um 500 v. Chr.", "um 30 v. Chr."], r: 0, e: "Also in der Frühzeit, als Ägypten geeint wurde." },
+    { f: "Was zeigt die Narmer-Tafel vor allem?", o: ["den Bau einer Pyramide", "die Einigung von Ober- und Unterägypten", "das Totengericht", "die Nilschwemme"], r: 1, e: "Narmer trägt die Kronen beider Landesteile." },
+    { f: "Mit welchen Zeichen ist der Name Narmer geschrieben?", o: ["Falke und Sonne", "Fisch und Meissel", "Schlange und Feder", "Löwe und Krone"], r: 1, e: "Wels (Fisch) und Meissel." },
+    { f: "Welche Krone trägt Narmer, wenn er den Feind mit der Keule erschlägt?", o: ["die rote Krone", "die weisse Krone", "die Doppelkrone", "keine Krone"], r: 1, e: "Die weisse Krone von Oberägypten (Süden)." },
+    { f: "Wofür steht der Papyrus auf der Narmer-Tafel?", o: ["für das Schreiben", "für das Nildelta (Unterägypten)", "für die Wüste", "für den Himmel"], r: 1, e: "Papyrus wuchs vor allem im Delta, im Norden." },
+    { f: "Wie zeichneten die Ägypter Menschen?", o: ["alles von vorn", "alles von der Seite", "Oberkörper von vorn, Kopf und Beine von der Seite", "Kopf von vorn, Körper von hinten"], r: 2, e: "Dazu das Auge von vorn und breite Schultern." },
+    { f: "Was ist der Proportionskanon?", o: ["ein Gesetz des Pharao", "ein Raster aus Quadraten für Figuren", "eine Waffe", "ein Kalender"], r: 1, e: "Früher war eine Figur 18 Quadrate hoch." },
+    { f: "Was trägt der Diener hinter Narmer mit der roten Krone?", o: ["einen Fächer", "die Sandalen des Königs", "eine Keule", "einen Krug"], r: 1, e: "Ein Zeichen, dass Narmer ein mächtiger Herrscher ist." }
+  ]
+},
+{
+  id: "pruefung-aegypten",
+  titel: "Ägypten: Quelle und Bild deuten (Prüfungstraining)",
+  text: `An der Prüfung kommen eine **schriftliche Quelle** mit Fragen und eine **Abbildung**, die du **erklären und deuten** sollst. Eigene Überlegungen sind ausdrücklich erwünscht.
+
+**Eine schriftliche Quelle bearbeiten**
+1. **Wer** hat den Text geschrieben, **wann** und **für wen**?
+2. **Worum** geht es? Fasse in eigenen Worten zusammen.
+3. Welche **Fachbegriffe** kommen vor? Erkläre sie (z.B. Maat, Jenseits, Pharao).
+4. Was **erfährt man** daraus über die Ägypter? Was ist vielleicht **übertrieben** oder einseitig?
+
+**Eine Abbildung erklären und deuten**
+1. **Beschreiben:** Was sieht man? Von links nach rechts oder von oben nach unten.
+2. **Erklären:** Was bedeuten die Figuren und Zeichen? (Tierköpfe der Götter, Kronen, Anch-Kreuz, Feder, Grösse der Figuren)
+3. **Deuten:** Was will das Bild sagen? Wer hat es machen lassen und warum?
+4. **Eigene Überlegung:** Was meinst du dazu? Begründe.
+
+**Checkliste für die Prüfung** (Stoff: Handout S. 5–12, Buch S. 48, 49, 52)
+- **Epochen** (Chronologie): pro Abschnitt ein Merkmal, Jahreszahlen nur grob
+- **Götterwelt**: Wie entstanden die Götter? Tier → Gott
+- **Religion und Totenkult**: Priester, Maat, Pharao als Sohn des Re, Mumifizierung
+- **Totengericht**: drei Szenen, Götter und ihre Aufgaben
+- **Schrift**: Hieroglyphen, Champollion, Keilschrift
+- **Narmer-Tafel**: Kronen, Einigung, Darstellungsweise
+
+**Beispielquelle** (aus dem Totengericht des Hunefer, um 1300 v. Chr.):
+«Ich habe kein Unrecht gegen Menschen begangen. Ich habe keinen Gott beleidigt. Ich habe keine Tiere misshandelt. Ich habe nicht getötet. Ich bin rein, ich bin rein, ich bin rein.»`,
+  karten: [
+    ["Vier Fragen an eine schriftliche Quelle", "Wer, wann, für wen? – Worum geht es? – Welche Fachbegriffe? – Was erfährt man, was ist einseitig?"],
+    ["Schritte bei einer Abbildung", "Beschreiben – Erklären – Deuten – eigene Überlegung"],
+    ["Was gehört zum Prüfungsstoff Ägypten?", "Epochen, Götterwelt, Religion/Totenkult, Totengericht, Schrift, Narmer-Tafel"]
+  ],
+  aufgaben: [
+    { f: "Beispielquelle: «Ich habe kein Unrecht gegen Menschen begangen. Ich habe keinen Gott beleidigt. Ich habe keine Tiere misshandelt. Ich habe nicht getötet. Ich bin rein …» Wer spricht hier, in welcher Situation und warum?", l: "Es spricht der verstorbene **Hunefer** (Schreiber, um 1300 v. Chr.) beim **Totengericht**, vor den 14 Göttern. Er beteuert, keine Sünden begangen zu haben, damit er die Prüfung besteht und im **Jenseits** weiterleben darf." },
+    { f: "Was erfährt man aus dieser Quelle über die Werte der Ägypter?", l: "Wichtig waren: kein Unrecht gegen Menschen, die Götter ehren, Tiere gut behandeln, nicht töten. Das entspricht der **Maat** (Wahrheit, Gerechtigkeit, Ordnung)." },
+    { f: "Ist es glaubwürdig, dass jemand sagt «Ich bin rein»? Formuliere eine eigene Überlegung.", l: "Wohl nicht ganz: Niemand macht nie einen Fehler. Der Text war eine feste **Rechtfertigungsrede**, die man auf Papyrus mit ins Grab bekam. Sie zeigt eher, wie man leben **sollte**, als wie Hunefer wirklich gelebt hat." },
+    { f: "Du bekommst ein Bild mit einem Gott mit Schakalkopf neben einer Waage. Wie gehst du vor?", l: "**Beschreiben:** Gott mit Schakalkopf, Waage mit Herz und Feder. **Erklären:** Das ist Anubis; Herz gegen die Feder der Maat. **Deuten:** Totengericht: Der Tote wird geprüft, ob er nach der Maat gelebt hat. **Eigene Überlegung:** z.B. warum diese Vorstellung den Menschen half, sich an Regeln zu halten." },
+    { f: "Nenne zu jeder Epoche des Alten Ägypten ein Merkmal (nur grob mit Jahreszahl).", l: "Frühzeit (um 3100): Einigung, Memphis. Altes Reich (um 2700): Pyramiden. 1. Zwischenzeit: Unruhe. Mittleres Reich (um 2050): Blüte, Nubien. 2. Zwischenzeit: Hyksos. Neues Reich (um 1550): goldenes Zeitalter, Tal der Könige. 3. Zwischenzeit: Nord- und Südreich. Spätzeit (um 715): Fremdherrschaft (Perser), Alexander 332. Ptolemäer (332–30): Kleopatra, dann Rom.\n\n**Mehr dazu im Thema «Chronologie des Alten Ägypten».**" }
+  ],
+  quiz: [
+    { f: "Was ist der erste Schritt, wenn du ein Bild deuten sollst?", o: ["deuten", "beschreiben", "bewerten", "auswendig lernen"], r: 1, e: "Zuerst beschreiben, dann erklären, dann deuten." },
+    { f: "Wer spricht in der Quelle «Ich habe nicht getötet … Ich bin rein»?", o: ["der Pharao bei der Krönung", "der verstorbene Hunefer beim Totengericht", "ein Priester im Tempel", "Champollion"], r: 1, e: "Es ist die Rechtfertigungsrede vor den 14 Göttern." },
+    { f: "Welche Frage gehört NICHT zu den Fragen an eine schriftliche Quelle?", o: ["Wer hat den Text geschrieben?", "Wann entstand er?", "Wie viel kostet das Buch heute?", "Was erfährt man daraus?"], r: 2, e: "Wichtig sind Autor, Zeit, Inhalt, Begriffe und Aussagekraft." }
+  ]
 }
   ]
 });

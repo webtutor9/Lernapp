@@ -472,8 +472,9 @@ function selection(f) {
   if (!DB.sel[f.id]) DB.sel[f.id] = f.art === "vokabeln" ? (f.standard ? f.standard.slice() : ["1", "2", "3", "4", "5"]) : all.slice();
   else {
     /* Neu hinzugekommene Abschnitte automatisch auswählen (bei Vokabeln nur, wenn sie in «standard» stehen).
-       Englisch hatte vor 1.18 noch keine Liste der bekannten Abschnitte: dort gilt Unit 1 als bekannt. */
-    const known = DB.known[f.id] || (f.id === "englisch" ? all.filter(x => /^1\./.test(x)) : null);
+       Ohne gespeicherte Liste (Stand vor 1.18): bei Englisch gilt Unit 1 als bekannt, bei Themenfächern
+       werden einmalig alle fehlenden Themen dazugenommen. */
+    const known = DB.known[f.id] || (f.id === "englisch" ? all.filter(x => /^1\./.test(x)) : f.art === "themen" ? [] : null);
     if (known) all.filter(x => !known.includes(x) && !DB.sel[f.id].includes(x) && (f.art !== "vokabeln" || !f.standard || f.standard.includes(x))).forEach(x => DB.sel[f.id].push(x));
   }
   if (String(DB.known[f.id]) !== String(all)) { DB.known[f.id] = all; save(); }
@@ -913,7 +914,7 @@ VIEWS.settings = () => {
 };
 
 /* ---------- Start ---------- */
-const VERSION = "1.18 (23.11.2026)";
+const VERSION = "1.19 (12.12.2026)";
 stack.push({ view: "home", params: {} });
 history.replaceState({ d: 1 }, "");
 render();
