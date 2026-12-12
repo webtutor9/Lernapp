@@ -152,7 +152,22 @@ details.aufg summary::-webkit-details-marker{display:none}
 .foot{color:var(--muted);font-size:13px;text-align:center;margin-top:26px}
 .coins{display:inline-flex;align-items:center;gap:5px;padding:5px 10px 5px 6px;border-radius:999px;background:var(--surface-2);font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;flex:none}
 .coins svg,.coinpop svg,.coinline svg{width:20px;height:20px;flex:none}
-.coins.bump{animation:bump .45s ease}
+.coins.bump,.w.bump{animation:bump .45s ease}
+button.coins{cursor:pointer;color:inherit}
+.badge svg{width:30px;height:30px}
+.wallet{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:18px 8px}
+.wallet .w svg{width:44px;height:44px}
+.wallet .w b{display:block;font-size:28px;font-variant-numeric:tabular-nums;margin-top:4px}
+.wallet .w span{font-size:13px;color:var(--muted)}
+.shopoffer{padding:16px}
+.trade{display:flex;align-items:center;justify-content:center;gap:14px}
+.trade .stack{display:flex;align-items:center;gap:6px;font-size:22px;font-weight:800}
+.trade .stack svg{width:36px;height:36px}
+.trade .arrow{font-size:24px;color:var(--muted)}
+.shoptext{text-align:center;margin-top:10px}
+.shoptext b{display:block}
+.shoptext span{font-size:14px;color:var(--muted)}
+.btn:disabled{opacity:.4}
 @keyframes bump{40%{transform:scale(1.18)}}
 .coinpop{position:fixed;z-index:60;display:flex;align-items:center;gap:4px;font-weight:800;font-size:18px;color:#a87b00;pointer-events:none;animation:coinup .9s ease-out forwards}
 @keyframes coinup{from{opacity:0;transform:translateY(6px)}20%{opacity:1}to{opacity:0;transform:translateY(-34px)}}
@@ -362,17 +377,34 @@ function sayHello() {
   });
 }
 /* ---------- Münzen: 1 Münze pro richtiger Antwort in Quiz, Schreiben und Rechentrainer ---------- */
-const COIN_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#f2c230" stroke="#b8860b" stroke-width="1.5"/><circle cx="12" cy="12" r="6.8" fill="none" stroke="#b8860b" stroke-width="1.2" opacity=".7"/><path d="M12 8.2v7.6M9.8 10h3.6a1.4 1.4 0 0 1 0 2.8h-2.8a1.4 1.4 0 0 0 0 2.8h3.6" fill="none" stroke="#8a6200" stroke-width="1.3" stroke-linecap="round"/></svg>';
+/* Münzarten: Bronze verdient man mit richtigen Antworten, Silber und Gold kauft man im Shop (10 : 1). */
+const COIN_COL = { bronze: ["#d08a4a", "#8a4f1d", "#6b3a12"], silver: ["#e3e6ea", "#8b929b", "#5f666e"], gold: ["#f4c63a", "#b8860b", "#8a6200"] };
+const COIN_NAME = { bronze: "Bronzemünze", silver: "Silbermünze", gold: "Goldmünze" };
+const coinSvg = k => { const [f, e, d] = COIN_COL[k];
+  return `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="${f}" stroke="${e}" stroke-width="1.5"/><circle cx="12" cy="12" r="7" fill="none" stroke="${e}" stroke-width="1.1" opacity=".75"/><path d="M12 7.6l1.3 2.7 3 .4-2.2 2.1.5 3-2.6-1.4-2.6 1.4.5-3-2.2-2.1 3-.4z" fill="${d}" opacity=".85"/><ellipse cx="9" cy="7.5" rx="3" ry="1.4" fill="#fff" opacity=".35" transform="rotate(-25 9 7.5)"/></svg>`; };
+const COIN_SVG = coinSvg("bronze");
+const RATE = 10;
 const today = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
-function coinData() { if (!DB.coins) DB.coins = { total: 0, days: {} }; return DB.coins; }
+function coinData() {
+  if (!DB.coins) DB.coins = { total: 0, days: {} };
+  const c = DB.coins;               /* total = insgesamt verdiente Bronzemünzen (für die Statistik) */
+  if (c.bronze === undefined) c.bronze = c.total;   /* Stand vor 1.21: bisherige Münzen werden Bronze */
+  if (c.silver === undefined) c.silver = 0;
+  if (c.gold === undefined) c.gold = 0;
+  return c;
+}
+function coinBadge() {
+  const c = coinData();
+  return `<button class="coins" id="coinbadge" aria-label="Münzshop">${COIN_SVG}<b>${c.bronze}</b>${c.silver ? coinSvg("silver") + `<b>${c.silver}</b>` : ""}${c.gold ? coinSvg("gold") + `<b>${c.gold}</b>` : ""}</button>`;
+}
 function coinsSince(daysBack) {
   const c = coinData(), from = new Date(); from.setHours(0, 0, 0, 0); from.setDate(from.getDate() - daysBack);
   return Object.entries(c.days).filter(([d]) => new Date(d + "T00:00:00") >= from).reduce((a, [, n]) => a + n, 0);
 }
 function addCoin(anchor) {
-  const c = coinData(); c.total++; c.days[today()] = (c.days[today()] || 0) + 1; save();
+  const c = coinData(); c.total++; c.bronze++; c.days[today()] = (c.days[today()] || 0) + 1; save();
   const badge = $("#coinbadge");
-  if (badge) { badge.querySelector("b").textContent = c.total; badge.classList.remove("bump"); void badge.offsetWidth; badge.classList.add("bump"); }
+  if (badge) { badge.querySelector("b").textContent = c.bronze; badge.classList.remove("bump"); void badge.offsetWidth; badge.classList.add("bump"); }
   try {
     const r = (anchor || badge || document.body).getBoundingClientRect();
     const pop = document.createElement("div"); pop.className = "coinpop"; pop.innerHTML = "+1 " + COIN_SVG;
@@ -381,7 +413,7 @@ function addCoin(anchor) {
     document.body.appendChild(pop); setTimeout(() => pop.remove(), 950);
   } catch (e) {}
 }
-const coinLine = n => n > 0 ? `<div class="coinline">+${n} ${COIN_SVG} ${n === 1 ? "Münze" : "Münzen"} verdient</div>` : "";
+const coinLine = n => n > 0 ? `<div class="coinline">+${n} ${COIN_SVG} ${n === 1 ? "Bronzemünze" : "Bronzemünzen"} verdient</div>` : "";
 const SICHER = 3;
 const known = k => box(k) >= SICHER;
 const pct = keys => keys.length ? Math.round(100 * keys.filter(known).length / keys.length) : 0;
@@ -527,9 +559,9 @@ window.addEventListener("popstate", e => {
 function shell(title, body, opts = {}) {
   const left = stack.length > 1 ? `<button class="iconbtn" id="b-back" aria-label="Zurück">${ICON.back}</button>` : `<span style="width:4px"></span>`;
   const right = opts.right || "";
-  const coins = `<span class="coins" id="coinbadge" title="Münzen">${COIN_SVG}<b>${coinData().total}</b></span>`;
-  $("#app").innerHTML = `<header class="bar">${left}<h1>${esc(title)}</h1>${coins}${right}</header>${body}`;
+  $("#app").innerHTML = `<header class="bar">${left}<h1>${esc(title)}</h1>${coinBadge()}${right}</header>${body}`;
   const b = $("#b-back"); if (b) b.onclick = back;
+  const cb = $("#coinbadge"); if (cb) cb.onclick = () => { if (stack[stack.length - 1].view !== "shop") go("shop"); };
 }
 function render() { const top = stack[stack.length - 1]; VIEWS[top.view](top.params); }
 
@@ -545,10 +577,45 @@ VIEWS.home = () => {
       <span style="flex:1;min-width:0"><span class="t">${esc(f.name)}</span><br><span class="s">${n} · ${p} % sicher</span>
       <span class="meter"><i style="width:${p}%"></i></span></span><span class="chev">${ICON.chev}</span></button>`;
   }).join("");
-  shell("Lernapp", `<div class="hero"><img src="startbild.jpg" alt="" width="1200" height="675"></div><h2 class="sec">Fächer</h2>${rows}<p class="foot">Der Lernstand wird nur auf diesem Gerät gespeichert.</p>`,
+  shell("Lernapp", `<div class="hero"><img src="startbild.jpg" alt="" width="1200" height="675"></div><h2 class="sec">Fächer</h2>${rows}
+    <h2 class="sec">Belohnung</h2><button class="card subject" id="b-shop"><span class="badge" style="background:#6b4a2b">${coinSvg("gold")}</span>
+      <span style="flex:1;min-width:0"><span class="t">Münzshop</span><br><span class="s">${coinData().bronze} Bronze · ${coinData().silver} Silber · ${coinData().gold} Gold</span></span><span class="chev">${ICON.chev}</span></button>
+    <p class="foot">Der Lernstand wird nur auf diesem Gerät gespeichert.</p>`,
     { right: `<button class="iconbtn" id="b-set" aria-label="Einstellungen">${ICON.gear}</button>` });
   document.querySelectorAll("[data-f]").forEach(b => b.onclick = () => go("fach", { id: b.dataset.f }));
   $("#b-set").onclick = () => go("settings");
+  $("#b-shop").onclick = () => go("shop");
+};
+
+/* --- Münzshop --- */
+VIEWS.shop = () => {
+  const c = coinData();
+  const offer = (from, to) => {
+    const can = Math.floor(c[from] / RATE);
+    return `<div class="card shopoffer">
+      <div class="trade"><span class="stack">${coinSvg(from)}<b>${RATE}</b></span><span class="arrow">→</span><span class="stack">${coinSvg(to)}<b>1</b></span></div>
+      <div class="shoptext"><b>1 ${COIN_NAME[to]}</b><span>kostet ${RATE} ${COIN_NAME[from]}n${can ? ` · du kannst ${can} kaufen` : ` · dir fehlen noch ${RATE - c[from] % RATE}`}</span></div>
+      <div class="actions"><button class="btn ok" data-buy="${from}:${to}:1" ${can ? "" : "disabled"}>1 kaufen</button><button class="btn ghost" data-buy="${from}:${to}:${can}" ${can > 1 ? "" : "disabled"}>Alle (${can})</button></div></div>`;
+  };
+  shell("Münzshop", `<div class="card wallet">
+      ${["bronze", "silver", "gold"].map(k => `<div class="w" id="w-${k}">${coinSvg(k)}<b>${c[k]}</b><span>${k === "bronze" ? "Bronze" : k === "silver" ? "Silber" : "Gold"}</span></div>`).join("")}</div>
+    <p class="hint">Bronzemünzen verdienst du mit richtigen Antworten im Quiz, beim Schreiben und im Rechentrainer. Hier tauschst du sie gegen wertvollere Münzen.</p>
+    <h2 class="sec">Silber kaufen</h2>${offer("bronze", "silver")}
+    <h2 class="sec">Gold kaufen</h2>${offer("silver", "gold")}
+    <p class="foot">Wert einer Goldmünze: ${RATE} Silber = ${RATE * RATE} Bronze</p>`);
+  document.querySelectorAll("[data-buy]").forEach(b => b.onclick = () => {
+    const [from, to, nStr] = b.dataset.buy.split(":"), n = +nStr;
+    if (!n || c[from] < n * RATE) return;
+    c[from] -= n * RATE; c[to] += n; save(); jingle();
+    render();
+    try {
+      const w = $("#w-" + to), r = w.getBoundingClientRect();
+      w.classList.add("bump");
+      const pop = document.createElement("div"); pop.className = "coinpop"; pop.innerHTML = "+" + n + " " + coinSvg(to);
+      pop.style.left = (r.left + r.width / 2 - 25) + "px"; pop.style.top = (r.top - 4) + "px";
+      document.body.appendChild(pop); setTimeout(() => pop.remove(), 950);
+    } catch (e) {}
+  });
 };
 
 VIEWS.fach = ({ id }) => {
@@ -924,10 +991,10 @@ VIEWS.settings = () => {
     <button class="switch ${opt("greet", true) ? "on" : ""}" id="b-greet" aria-label="Begrüssung"></button></div>
     <div class="card" style="padding:14px 16px;margin-top:10px"><div class="rowtools" style="margin:0"><button class="pill" id="b-hello">Probe hören</button><button class="pill" id="b-tone">Ton testen</button></div>
     <small id="diag" style="display:block;margin-top:10px;color:var(--muted)"></small></div>
-    <h2 class="sec">Münzen</h2><div class="card coinstats">
+    <h2 class="sec">Verdiente Bronzemünzen</h2><div class="card coinstats">
       <div><b>${coinsSince(0)}</b><span>heute</span></div><div><b>${coinsSince(6)}</b><span>7 Tage</span></div><div><b>${coinData().total}</b><span>insgesamt</span></div></div>
-    <p class="hint">Eine Münze gibt es für jede richtige Antwort im Quiz, beim Schreiben und im Rechentrainer.</p>
-    <div class="rowtools"><button class="pill" id="b-coinreset">Münzen auf 0 setzen</button></div>
+    <p class="hint">Eine Bronzemünze gibt es für jede richtige Antwort im Quiz, beim Schreiben und im Rechentrainer. Im Münzshop gibt es für ${RATE} Bronze 1 Silber und für ${RATE} Silber 1 Gold. Kontostand: ${coinData().bronze} Bronze, ${coinData().silver} Silber, ${coinData().gold} Gold.</p>
+    <div class="rowtools"><button class="pill" id="b-coinreset">Alle Münzen auf 0 setzen</button></div>
     <h2 class="sec">Lernstand zurücksetzen</h2><div class="card">
     ${FAECHER.map(f => `<button class="topic" data-r="${f.id}"><span class="tt"><b>${esc(f.name)}</b><small>${pct(fachKeys(f))} % sicher</small></span><span style="color:var(--bad);font-size:15px">Zurücksetzen</span></button>`).join("")}</div>
     <p class="hint">Der Lernstand ist nur auf diesem Gerät gespeichert. Auf iPhone und iPad wird getrennt gezählt.</p>
@@ -935,7 +1002,7 @@ VIEWS.settings = () => {
     <p class="foot">Lernapp · Version ${VERSION}</p>`);
   $("#b-sound").onclick = () => { setOpt("sound", !opt("sound", true)); if (opt("sound", true)) jingle(); render(); };
   $("#b-greet").onclick = () => { setOpt("greet", !opt("greet", true)); render(); };
-  $("#b-coinreset").onclick = () => { if (!confirm("Alle Münzen wirklich auf 0 setzen?")) return; DB.coins = { total: 0, days: {} }; save(); render(); };
+  $("#b-coinreset").onclick = () => { if (!confirm("Alle Münzen wirklich auf 0 setzen?")) return; DB.coins = { total: 0, days: {}, bronze: 0, silver: 0, gold: 0 }; save(); render(); };
   const diag = () => setTimeout(() => {
     $("#diag").textContent = `Audio: ${AC ? AC.state : "–"} · Sitzung: ${navigator.audioSession ? navigator.audioSession.type : "nicht verfügbar"} · Begrüssung: ${HELLO ? "geladen" : "nicht geladen"} · Töne: ${opt("sound", true) ? "an" : "aus"}`;
   }, 600);
@@ -951,7 +1018,7 @@ VIEWS.settings = () => {
 };
 
 /* ---------- Start ---------- */
-const VERSION = "1.20 (12.12.2026)";
+const VERSION = "1.21 (12.12.2026)";
 stack.push({ view: "home", params: {} });
 history.replaceState({ d: 1 }, "");
 render();

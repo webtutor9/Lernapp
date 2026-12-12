@@ -1,6 +1,6 @@
 /* Offline-Speicher der Lernapp.
    Bei jeder neuen Version die Nummer in CACHE erhöhen und neue Dateien in FILES eintragen. */
-const CACHE = "lernapp-v21";
+const CACHE = "lernapp-v22";
 const FILES = [
   "./",
   "./index.html",
